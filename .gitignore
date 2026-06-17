@@ -1,0 +1,15 @@
+node_modules/
+mystery-noir-game/node_modules/
+server/node_modules/
+
+.env
+server/.env
+
+dist/
+mystery-noir-game/dist/
+
+*.log
+npm-debug.log*
+
+.DS_Store
+Thumbs.db
